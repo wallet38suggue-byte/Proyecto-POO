@@ -1,0 +1,14 @@
+# Compilados y salidas de NetBeans / Java
+build/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# Configuración privada de NetBeans
+nbproject/private/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
